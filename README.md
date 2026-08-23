@@ -4,6 +4,11 @@ Next.js frontend for a fine-tuned Hindi GPT-2 sentence completer,
 built for a Stanford CS224N project. Source model/training notebook:
 https://github.com/blackirron/Hindi-Sentence-Completer-CS224N-project
 
+
+Live site: https://hindisentencecompleter.vercel.app
+
+wop..
+
 ## Pages
 
 - `/` — hero, live mini-demo, feature grid
